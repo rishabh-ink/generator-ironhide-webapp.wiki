@@ -14,7 +14,6 @@ The following are some reference links for further exploration.
 * [Ruby](https://www.ruby-lang.org)
 * [Sass](http://sass-lang.org)
 * [Compass](https://compass-style.org)
-
 * [Hologram](http://trulia.github.io/hologram)
 * [ESLint](https://eslint.org)
 * [Karma](http://karma-runner.github.io/0.13/index.html)
