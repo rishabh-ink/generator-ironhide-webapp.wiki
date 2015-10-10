@@ -1,5 +1,5 @@
 # Reference links
-The following are some reference links for further learning.
+The following are some reference links for further exploration.
 
 ## Learning
 * [Atomic design](http://atomicdesign.bradfrost.com)
