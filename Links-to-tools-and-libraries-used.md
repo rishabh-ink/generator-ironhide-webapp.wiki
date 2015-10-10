@@ -25,6 +25,8 @@ The following are some reference links for further learning.
 * [jQuery UI](https://jqueryui.com)
 * [jQuery Widget Factory](https://jqueryui.com/widget)
 * [ReactJS](https://facebook.github.io/react)
+* [ReactJS .NET](http://reactjs.net)
+* [Microsoft ASP MVC 5](http://www.asp.net/mvc/mvc5)
 
 ## Open source
 * [Voxel](https://github.com/rishabhsrao/voxel)
